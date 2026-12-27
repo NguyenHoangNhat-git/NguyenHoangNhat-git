@@ -9,7 +9,7 @@ Seeking a **4–6 month internship starting April 2027** in applied AI, computer
 
 ## Highlighted Projects
 
-- **[UAV Multi-Object Tracking (VisDrone-MOT)](https://github.com/NguyenHoangNhat-git)** — Fine-tuned YOLO26n + BoT-SORT (GMC) with TrackEval ablations, leakage/failure diagnostics, and PyTorch vs. ONNX Runtime benchmarks. *PyTorch, OpenCV, ONNX Runtime*
+- **[UAV Multi-Object Tracking (VisDrone-MOT)](https://github.com/NguyenHoangNhat-git/Multi-object-tracking-for-UAV-footage-VisDrone-MOT-)** — Fine-tuned YOLO26n + BoT-SORT (GMC) with TrackEval ablations, leakage/failure diagnostics, and PyTorch vs. ONNX Runtime benchmarks. *PyTorch, OpenCV, ONNX Runtime*
 - **[On-Device AR Segmentation (Meta Quest 3)](https://github.com/NguyenHoangNhat-git/Segmentation-Pipeline-on-Meta-Quest-3)** — Research assistantship at MIA Lab (La Rochelle). Two-stage pipeline (YOLOv8n detection, gaze-selected ROI, YOLO26n-sem overlay) at **15 FPS** on-device (**0.876 mAP50-95**, **0.937 mIoU**). *Unity Sentis, ONNX, Ultralytics*
 - **[GAIA Problem-Solving Agent](https://huggingface.co/spaces/NerfedDoge/HF_Agent_course_Unit_4_Final_evaluation)** — Tool-using LangGraph agent (search, files/PDF, vision, Whisper audio, YouTube, Python) with retries, fallbacks, and LangFuse tracing (**18/20** GAIA Level 1). *LangGraph, Qwen, GPT-4o, LangFuse*
 - **[Local AI Coding Assistant](https://github.com/NguyenHoangNhat-git/Coding-Agent)** — Offline VSCode extension + FastAPI/LangGraph backend with streaming, tool calls, and MongoDB memory. *LangGraph, Ollama, FastAPI, TypeScript*
